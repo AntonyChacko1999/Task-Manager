@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Admin Dashboard</h2>
+
+<p>Welcome, Admin! You can assign tasks to users and view their reports.</p>
+
+<div class="d-flex gap-2">
+    <a href="{% url 'assigntask' %}" class="btn btn-primary">Assign New Task</a>
+    <a href="{% url 'completedtasks' %}" class="btn btn-info">View Completed Tasks</a>
+</div>
+{% endblock %}

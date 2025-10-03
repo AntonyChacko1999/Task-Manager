@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>SuperAdmin Dashboard</h2>
+
+<p>Welcome, SuperAdmin! You can manage tasks and view all reports.</p>
+
+<div class="d-flex gap-2">
+    <a href="{% url 'assigntask' %}" class="btn btn-primary">Assign New Task</a>
+    <a href="{% url 'completedtasks' %}" class="btn btn-info">View Completed Tasks</a>
+</div>
+{% endblock %}
